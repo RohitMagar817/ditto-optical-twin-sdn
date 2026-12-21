@@ -1,0 +1,154 @@
+{
+  "receiver_only": {
+    "mode": "receiver_only",
+    "best_checkpoint": "/home/a46440/Documents/polimi-project/weights_tz100_v6/erm/receiver_only/erm_best_model.pt",
+    "runs": [
+      {
+        "run": 0,
+        "seed": 42,
+        "accuracy": 66.15,
+        "macro_f1": 0.8556,
+        "top1_localization_accuracy": 42.4
+      },
+      {
+        "run": 1,
+        "seed": 143,
+        "accuracy": 66.45,
+        "macro_f1": 0.8567,
+        "top1_localization_accuracy": 42.0
+      },
+      {
+        "run": 2,
+        "seed": 244,
+        "accuracy": 65.78,
+        "macro_f1": 0.8594,
+        "top1_localization_accuracy": 43.6
+      },
+      {
+        "run": 3,
+        "seed": 345,
+        "accuracy": 65.25,
+        "macro_f1": 0.855,
+        "top1_localization_accuracy": 41.85
+      },
+      {
+        "run": 4,
+        "seed": 446,
+        "accuracy": 65.9,
+        "macro_f1": 0.8572,
+        "top1_localization_accuracy": 42.6625
+      },
+      {
+        "run": 5,
+        "seed": 547,
+        "accuracy": 66.12,
+        "macro_f1": 0.8575,
+        "top1_localization_accuracy": 42.2375
+      },
+      {
+        "run": 6,
+        "seed": 648,
+        "accuracy": 65.95,
+        "macro_f1": 0.8543,
+        "top1_localization_accuracy": 43.3875
+      },
+      {
+        "run": 7,
+        "seed": 749,
+        "accuracy": 66.39,
+        "macro_f1": 0.8493,
+        "top1_localization_accuracy": 42.1625
+      },
+      {
+        "run": 8,
+        "seed": 850,
+        "accuracy": 62.67,
+        "macro_f1": 0.8455,
+        "top1_localization_accuracy": 42.0625
+      },
+      {
+        "run": 9,
+        "seed": 951,
+        "accuracy": 65.89,
+        "macro_f1": 0.8563,
+        "top1_localization_accuracy": 42.375
+      }
+    ]
+  },
+  "full": {
+    "mode": "full",
+    "best_checkpoint": "/home/a46440/Documents/polimi-project/weights_tz100_v6/erm/full/erm_best_model.pt",
+    "runs": [
+      {
+        "run": 0,
+        "seed": 42,
+        "accuracy": 99.6,
+        "macro_f1": 0.9965,
+        "top1_localization_accuracy": 99.5375
+      },
+      {
+        "run": 1,
+        "seed": 143,
+        "accuracy": 99.63,
+        "macro_f1": 0.998,
+        "top1_localization_accuracy": 99.7125
+      },
+      {
+        "run": 2,
+        "seed": 244,
+        "accuracy": 99.66,
+        "macro_f1": 0.9976,
+        "top1_localization_accuracy": 99.6625
+      },
+      {
+        "run": 3,
+        "seed": 345,
+        "accuracy": 99.51,
+        "macro_f1": 0.9967,
+        "top1_localization_accuracy": 99.6375
+      },
+      {
+        "run": 4,
+        "seed": 446,
+        "accuracy": 99.53,
+        "macro_f1": 0.9972,
+        "top1_localization_accuracy": 99.6125
+      },
+      {
+        "run": 5,
+        "seed": 547,
+        "accuracy": 99.55,
+        "macro_f1": 0.997,
+        "top1_localization_accuracy": 99.5875
+      },
+      {
+        "run": 6,
+        "seed": 648,
+        "accuracy": 99.35,
+        "macro_f1": 0.9963,
+        "top1_localization_accuracy": 99.6625
+      },
+      {
+        "run": 7,
+        "seed": 749,
+        "accuracy": 99.69,
+        "macro_f1": 0.998,
+        "top1_localization_accuracy": 99.75
+      },
+      {
+        "run": 8,
+        "seed": 850,
+        "accuracy": 99.6,
+        "macro_f1": 0.9971,
+        "top1_localization_accuracy": 99.6125
+      },
+      {
+        "run": 9,
+        "seed": 951,
+        "accuracy": 99.41,
+        "macro_f1": 0.9969,
+        "top1_localization_accuracy": 99.675
+      }
+    ]
+  }
+}

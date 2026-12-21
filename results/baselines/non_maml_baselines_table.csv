@@ -1,0 +1,33 @@
+observability_mode,group,model,adaptation,num_runs,accuracy_mean,accuracy_std,hamming_mean,hamming_std,macro_f1_mean,macro_f1_std,loc_mean,loc_std
+receiver_only,baseline,Rule-Based NMS (Thresholds),0-Shot (Rules),1,25.58,0.0,72.37,0.0,0.3666,0.0,7.54,0.0
+receiver_only,baseline,Random Forest (Tabular),0-Shot,10,78.95,0.09,91.98,0.01,0.8731,0.0002,,
+receiver_only,baseline,Standard ANN (MLP),5-Shot (Transfer),10,66.57,0.52,89.86,0.28,0.8573,0.0031,,
+receiver_only,baseline+ablation,Transfer Learning GNN (w/o MAML),5-Shot (Transfer),10,67.23,0.64,89.98,0.27,0.8556,0.0034,44.7,0.72
+receiver_only,ablation,Ablation: w/o GNN (BiGRU Only),5-Shot (Transfer),10,67.31,1.92,89.17,0.63,0.8381,0.0105,34.25,0.33
+receiver_only,ablation,Ablation: w/o BiGRU (Static GNN),5-Shot (Transfer),10,66.18,1.88,89.31,0.86,0.8484,0.0095,44.63,0.47
+receiver_only,ablation,Ablation: w/o Global Z-Score Norm,5-Shot (Transfer),10,58.73,2.84,86.18,1.27,0.7601,0.0143,39.17,1.61
+receiver_only,proposed,Proposed TemporalGNN-MAML,5-Shot (MAML),10,69.35,0.41,90.34,0.11,0.8496,0.0033,42.89,0.66
+sparse_opm_3link,baseline,Rule-Based NMS (Thresholds),0-Shot (Rules),1,25.58,0.0,72.37,0.0,0.3666,0.0,21.01,0.0
+sparse_opm_3link,baseline,Random Forest (Tabular),0-Shot,10,83.92,0.08,93.69,0.03,0.8958,0.0004,,
+sparse_opm_3link,baseline,Standard ANN (MLP),5-Shot (Transfer),10,76.15,0.98,92.22,0.18,0.881,0.0017,,
+sparse_opm_3link,baseline+ablation,Transfer Learning GNN (w/o MAML),5-Shot (Transfer),10,76.47,1.78,92.09,0.36,0.8751,0.0045,67.6,1.23
+sparse_opm_3link,ablation,Ablation: w/o GNN (BiGRU Only),5-Shot (Transfer),10,67.58,2.93,89.4,1.07,0.8446,0.0139,46.96,0.47
+sparse_opm_3link,ablation,Ablation: w/o BiGRU (Static GNN),5-Shot (Transfer),10,76.93,2.35,92.2,0.49,0.8766,0.0056,67.9,1.27
+sparse_opm_3link,ablation,Ablation: w/o Global Z-Score Norm,5-Shot (Transfer),10,68.22,2.48,89.03,1.18,0.7913,0.0146,59.1,1.73
+sparse_opm_3link,proposed,Proposed TemporalGNN-MAML,5-Shot (MAML),10,73.73,1.1,91.59,0.2,0.865,0.0051,65.42,1.32
+sparse_opm_2link,baseline,Rule-Based NMS (Thresholds),0-Shot (Rules),1,25.58,0.0,72.37,0.0,0.3666,0.0,27.18,0.0
+sparse_opm_2link,baseline,Random Forest (Tabular),0-Shot,10,86.04,0.09,94.65,0.02,0.9102,0.0004,,
+sparse_opm_2link,baseline,Standard ANN (MLP),5-Shot (Transfer),10,81.64,1.12,93.71,0.22,0.8998,0.003,,
+sparse_opm_2link,baseline+ablation,Transfer Learning GNN (w/o MAML),5-Shot (Transfer),10,82.57,1.22,94.16,0.36,0.9046,0.0059,81.84,1.19
+sparse_opm_2link,ablation,Ablation: w/o GNN (BiGRU Only),5-Shot (Transfer),10,67.97,1.97,89.65,0.88,0.8488,0.0136,54.36,0.8
+sparse_opm_2link,ablation,Ablation: w/o BiGRU (Static GNN),5-Shot (Transfer),10,83.03,2.8,94.28,0.66,0.9066,0.0089,82.53,0.68
+sparse_opm_2link,ablation,Ablation: w/o Global Z-Score Norm,5-Shot (Transfer),10,72.06,2.1,90.51,0.95,0.814,0.0125,70.93,1.58
+sparse_opm_2link,proposed,Proposed TemporalGNN-MAML,5-Shot (MAML),10,77.43,1.07,92.56,0.19,0.8793,0.0037,75.75,2.39
+full,baseline,Rule-Based NMS (Thresholds),0-Shot (Rules),1,25.58,0.0,72.37,0.0,0.3666,0.0,56.64,0.0
+full,baseline,Random Forest (Tabular),0-Shot,10,89.26,0.08,97.18,0.02,0.9475,0.0004,,
+full,baseline,Standard ANN (MLP),5-Shot (Transfer),10,91.22,0.5,96.25,0.24,0.9319,0.0047,,
+full,baseline+ablation,Transfer Learning GNN (w/o MAML),5-Shot (Transfer),10,99.44,0.55,99.83,0.15,0.9972,0.0024,99.24,0.08
+full,ablation,Ablation: w/o GNN (BiGRU Only),5-Shot (Transfer),10,67.87,4.33,89.28,1.84,0.8246,0.0241,87.42,3.63
+full,ablation,Ablation: w/o BiGRU (Static GNN),5-Shot (Transfer),10,99.45,0.43,99.83,0.11,0.9972,0.0019,99.2,0.07
+full,ablation,Ablation: w/o Global Z-Score Norm,5-Shot (Transfer),10,88.93,2.03,96.0,0.82,0.9318,0.0139,92.32,1.54
+full,proposed,Proposed TemporalGNN-MAML,5-Shot (MAML),10,98.92,0.33,99.67,0.09,0.9943,0.0016,99.49,0.11

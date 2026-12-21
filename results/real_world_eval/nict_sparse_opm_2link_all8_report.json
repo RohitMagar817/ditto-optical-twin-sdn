@@ -1,0 +1,3953 @@
+{
+  "timestamp": "2026-12-07 04:57:36",
+  "protocol": "pure_untouched_nict_canonical_maml",
+  "weights_path": "/home/a46440/Documents/polimi-project/weights_tz100_v6/sparse_opm_2link/best_meta_model.pt",
+  "telemetry_mask_mode": "sparse_opm_2link",
+  "require_complete_telemetry": false,
+  "require_q_for_wss": false,
+  "fuse_888_old_multimonitor": false,
+  "adaptation_config": {
+    "inner_lr": 0.015,
+    "inner_steps": 5,
+    "loc_weight": 0.35
+  },
+  "total_experiments_evaluated": 72,
+  "total_physical_samples": 23346,
+  "overall_domain_scoped": {
+    "0_shot": {
+      "k_shot": 0,
+      "num_runs": 1,
+      "accuracy": 39.9,
+      "accuracy_std": 0.0,
+      "balanced_accuracy": 54.02,
+      "balanced_accuracy_std": 0.0,
+      "macro_f1": 0.3525,
+      "macro_f1_std": 0.0,
+      "top1_localization_accuracy": 39.29,
+      "top1_localization_accuracy_std": 0.0,
+      "stage_localization_accuracy": 72.53,
+      "stage_localization_accuracy_std": 0.0,
+      "mean_latency_ms": 0.06,
+      "per_class_pooled": {
+        "Span Attenuation": {
+          "precision": 1.0,
+          "recall": 0.3557,
+          "f1_score": 0.5247,
+          "support": 15187,
+          "false_positives": 0
+        },
+        "WSS Passband Narrowing": {
+          "precision": 0.0485,
+          "recall": 0.3714,
+          "f1_score": 0.0858,
+          "support": 762,
+          "false_positives": 5553
+        },
+        "EDFA Degradation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 0
+        },
+        "Cascaded Saturation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 0
+        },
+        "Nominal": {
+          "precision": 0.2981,
+          "recall": 0.8934,
+          "f1_score": 0.4471,
+          "support": 2684,
+          "false_positives": 5645
+        }
+      }
+    },
+    "1_shot": {
+      "k_shot": 1,
+      "num_runs": 10,
+      "accuracy": 91.1,
+      "accuracy_std": 1.69,
+      "balanced_accuracy": 92.18,
+      "balanced_accuracy_std": 3.1,
+      "macro_f1": 0.8186,
+      "macro_f1_std": 0.0318,
+      "top1_localization_accuracy": 42.49,
+      "top1_localization_accuracy_std": 0.66,
+      "stage_localization_accuracy": 75.99,
+      "stage_localization_accuracy_std": 0.65,
+      "mean_latency_ms": 0.04,
+      "per_class_pooled": {
+        "Span Attenuation": {
+          "precision": 0.9785,
+          "recall": 0.9581,
+          "f1_score": 0.9682,
+          "support": 151870,
+          "false_positives": 3198
+        },
+        "WSS Passband Narrowing": {
+          "precision": 0.4896,
+          "recall": 0.8974,
+          "f1_score": 0.6335,
+          "support": 7620,
+          "false_positives": 7129
+        },
+        "EDFA Degradation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 0
+        },
+        "Cascaded Saturation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 0
+        },
+        "Nominal": {
+          "precision": 0.7961,
+          "recall": 0.91,
+          "f1_score": 0.8492,
+          "support": 26840,
+          "false_positives": 6257
+        }
+      }
+    },
+    "3_shot": {
+      "k_shot": 3,
+      "num_runs": 10,
+      "accuracy": 88.04,
+      "accuracy_std": 1.68,
+      "balanced_accuracy": 93.42,
+      "balanced_accuracy_std": 2.17,
+      "macro_f1": 0.7771,
+      "macro_f1_std": 0.0186,
+      "top1_localization_accuracy": 48.75,
+      "top1_localization_accuracy_std": 1.36,
+      "stage_localization_accuracy": 87.77,
+      "stage_localization_accuracy_std": 1.48,
+      "mean_latency_ms": 0.04,
+      "per_class_pooled": {
+        "Span Attenuation": {
+          "precision": 0.9834,
+          "recall": 0.9764,
+          "f1_score": 0.9799,
+          "support": 151870,
+          "false_positives": 2507
+        },
+        "WSS Passband Narrowing": {
+          "precision": 0.2861,
+          "recall": 0.9033,
+          "f1_score": 0.4346,
+          "support": 7620,
+          "false_positives": 17174
+        },
+        "EDFA Degradation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 0
+        },
+        "Cascaded Saturation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 0
+        },
+        "Nominal": {
+          "precision": 0.9052,
+          "recall": 0.923,
+          "f1_score": 0.914,
+          "support": 26840,
+          "false_positives": 2593
+        }
+      }
+    },
+    "5_shot": {
+      "k_shot": 5,
+      "num_runs": 10,
+      "accuracy": 92.91,
+      "accuracy_std": 1.81,
+      "balanced_accuracy": 96.07,
+      "balanced_accuracy_std": 1.01,
+      "macro_f1": 0.848,
+      "macro_f1_std": 0.0314,
+      "top1_localization_accuracy": 42.95,
+      "top1_localization_accuracy_std": 2.66,
+      "stage_localization_accuracy": 80.39,
+      "stage_localization_accuracy_std": 0.7,
+      "mean_latency_ms": 0.04,
+      "per_class_pooled": {
+        "Span Attenuation": {
+          "precision": 0.9821,
+          "recall": 0.9838,
+          "f1_score": 0.9829,
+          "support": 151870,
+          "false_positives": 2726
+        },
+        "WSS Passband Narrowing": {
+          "precision": 0.4436,
+          "recall": 0.9722,
+          "f1_score": 0.6093,
+          "support": 7620,
+          "false_positives": 9290
+        },
+        "EDFA Degradation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 0
+        },
+        "Cascaded Saturation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 0
+        },
+        "Nominal": {
+          "precision": 0.954,
+          "recall": 0.9261,
+          "f1_score": 0.9398,
+          "support": 26840,
+          "false_positives": 1199
+        }
+      }
+    }
+  },
+  "overall_open_world": {
+    "0_shot": {
+      "k_shot": 0,
+      "num_runs": 1,
+      "accuracy": 24.87,
+      "accuracy_std": 0.0,
+      "balanced_accuracy": 53.68,
+      "balanced_accuracy_std": 0.0,
+      "macro_f1": 0.3633,
+      "macro_f1_std": 0.0,
+      "top1_localization_accuracy": 24.48,
+      "top1_localization_accuracy_std": 0.0,
+      "stage_localization_accuracy": 66.06,
+      "stage_localization_accuracy_std": 0.0,
+      "mean_latency_ms": 0.04,
+      "per_class_pooled": {
+        "Span Attenuation": {
+          "precision": 1.0,
+          "recall": 0.3557,
+          "f1_score": 0.5247,
+          "support": 15187,
+          "false_positives": 0
+        },
+        "WSS Passband Narrowing": {
+          "precision": 0.0485,
+          "recall": 0.3714,
+          "f1_score": 0.0858,
+          "support": 762,
+          "false_positives": 5553
+        },
+        "EDFA Degradation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 1298
+        },
+        "Cascaded Saturation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 2335
+        },
+        "Nominal": {
+          "precision": 0.3288,
+          "recall": 0.8834,
+          "f1_score": 0.4793,
+          "support": 2684,
+          "false_positives": 4839
+        }
+      }
+    },
+    "1_shot": {
+      "k_shot": 1,
+      "num_runs": 10,
+      "accuracy": 77.73,
+      "accuracy_std": 3.47,
+      "balanced_accuracy": 91.68,
+      "balanced_accuracy_std": 2.69,
+      "macro_f1": 0.7976,
+      "macro_f1_std": 0.0374,
+      "top1_localization_accuracy": 41.06,
+      "top1_localization_accuracy_std": 0.44,
+      "stage_localization_accuracy": 74.57,
+      "stage_localization_accuracy_std": 0.43,
+      "mean_latency_ms": 0.04,
+      "per_class_pooled": {
+        "Span Attenuation": {
+          "precision": 0.9832,
+          "recall": 0.9335,
+          "f1_score": 0.9577,
+          "support": 151870,
+          "false_positives": 2428
+        },
+        "WSS Passband Narrowing": {
+          "precision": 0.4452,
+          "recall": 0.8996,
+          "f1_score": 0.5956,
+          "support": 7620,
+          "false_positives": 8542
+        },
+        "EDFA Degradation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 10911
+        },
+        "Cascaded Saturation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 13219
+        },
+        "Nominal": {
+          "precision": 0.7583,
+          "recall": 0.9174,
+          "f1_score": 0.8303,
+          "support": 26840,
+          "false_positives": 7850
+        }
+      }
+    },
+    "3_shot": {
+      "k_shot": 3,
+      "num_runs": 10,
+      "accuracy": 68.8,
+      "accuracy_std": 1.82,
+      "balanced_accuracy": 94.01,
+      "balanced_accuracy_std": 2.31,
+      "macro_f1": 0.7702,
+      "macro_f1_std": 0.0202,
+      "top1_localization_accuracy": 49.87,
+      "top1_localization_accuracy_std": 3.41,
+      "stage_localization_accuracy": 86.19,
+      "stage_localization_accuracy_std": 2.29,
+      "mean_latency_ms": 0.04,
+      "per_class_pooled": {
+        "Span Attenuation": {
+          "precision": 0.989,
+          "recall": 0.9641,
+          "f1_score": 0.9764,
+          "support": 151870,
+          "false_positives": 1636
+        },
+        "WSS Passband Narrowing": {
+          "precision": 0.2618,
+          "recall": 0.9119,
+          "f1_score": 0.4068,
+          "support": 7620,
+          "false_positives": 19594
+        },
+        "EDFA Degradation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 2369
+        },
+        "Cascaded Saturation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 32296
+        },
+        "Nominal": {
+          "precision": 0.9072,
+          "recall": 0.9442,
+          "f1_score": 0.9253,
+          "support": 26840,
+          "false_positives": 2592
+        }
+      }
+    },
+    "5_shot": {
+      "k_shot": 5,
+      "num_runs": 10,
+      "accuracy": 70.64,
+      "accuracy_std": 3.83,
+      "balanced_accuracy": 95.43,
+      "balanced_accuracy_std": 0.84,
+      "macro_f1": 0.7989,
+      "macro_f1_std": 0.0295,
+      "top1_localization_accuracy": 42.87,
+      "top1_localization_accuracy_std": 1.75,
+      "stage_localization_accuracy": 79.15,
+      "stage_localization_accuracy_std": 1.91,
+      "mean_latency_ms": 0.04,
+      "per_class_pooled": {
+        "Span Attenuation": {
+          "precision": 0.9859,
+          "recall": 0.9461,
+          "f1_score": 0.9656,
+          "support": 151870,
+          "false_positives": 2050
+        },
+        "WSS Passband Narrowing": {
+          "precision": 0.3885,
+          "recall": 0.9724,
+          "f1_score": 0.5552,
+          "support": 7620,
+          "false_positives": 11662
+        },
+        "EDFA Degradation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 4594
+        },
+        "Cascaded Saturation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 0,
+          "false_positives": 30555
+        },
+        "Nominal": {
+          "precision": 0.792,
+          "recall": 0.9443,
+          "f1_score": 0.8615,
+          "support": 26840,
+          "false_positives": 6657
+        }
+      }
+    }
+  },
+  "per_topology_benchmarks": {
+    "0888": {
+      "nodes": [
+        "NodeB_Tx",
+        "NodeB_Booster",
+        "NodeC_Preamp",
+        "NodeC_WSS",
+        "NodeC_Booster",
+        "NodeD_Preamp",
+        "NodeD_WSS",
+        "NodeD_Booster",
+        "NodeE_Preamp",
+        "NodeE_WSS",
+        "NodeE_Rx"
+      ],
+      "total_windows": 858,
+      "nominal_windows": 202,
+      "span_attenuation_windows": 656,
+      "wss_detuning_windows": 0,
+      "domain_scoped": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 43.71,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 56.53,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.691,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 35.18,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 67.69,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.69,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.3231,
+              "f1_score": 0.4884,
+              "support": 523,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 385
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.8075,
+              "f1_score": 0.8935,
+              "support": 161,
+              "false_positives": 0
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 99.78,
+          "accuracy_std": 0.15,
+          "balanced_accuracy": 99.53,
+          "balanced_accuracy_std": 0.32,
+          "macro_f1": 0.9969,
+          "macro_f1_std": 0.0021,
+          "top1_localization_accuracy": 32.5,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 67.69,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.05,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9971,
+              "recall": 1.0,
+              "f1_score": 0.9986,
+              "support": 5230,
+              "false_positives": 15
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9907,
+              "f1_score": 0.9953,
+              "support": 1610,
+              "false_positives": 0
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 98.63,
+          "accuracy_std": 1.08,
+          "balanced_accuracy": 97.08,
+          "balanced_accuracy_std": 2.3,
+          "macro_f1": 0.9802,
+          "macro_f1_std": 0.0159,
+          "top1_localization_accuracy": 67.5,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 100.0,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9823,
+              "recall": 1.0,
+              "f1_score": 0.9911,
+              "support": 5230,
+              "false_positives": 94
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9416,
+              "f1_score": 0.9699,
+              "support": 1610,
+              "false_positives": 0
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 99.26,
+          "accuracy_std": 0.75,
+          "balanced_accuracy": 98.42,
+          "balanced_accuracy_std": 1.59,
+          "macro_f1": 0.9894,
+          "macro_f1_std": 0.0108,
+          "top1_localization_accuracy": 35.91,
+          "top1_localization_accuracy_std": 2.0,
+          "stage_localization_accuracy": 67.69,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.05,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9903,
+              "recall": 1.0,
+              "f1_score": 0.9951,
+              "support": 5230,
+              "false_positives": 51
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9683,
+              "f1_score": 0.9839,
+              "support": 1610,
+              "false_positives": 0
+            }
+          }
+        }
+      },
+      "open_world": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 43.71,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 56.53,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.691,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 35.18,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 67.69,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.3231,
+              "f1_score": 0.4884,
+              "support": 523,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 385
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.8075,
+              "f1_score": 0.8935,
+              "support": 161,
+              "false_positives": 0
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 98.04,
+          "accuracy_std": 1.73,
+          "balanced_accuracy": 95.84,
+          "balanced_accuracy_std": 3.68,
+          "macro_f1": 0.9771,
+          "macro_f1_std": 0.0205,
+          "top1_localization_accuracy": 32.5,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 67.69,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9985,
+              "recall": 1.0,
+              "f1_score": 0.9992,
+              "support": 5230,
+              "false_positives": 8
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 134
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9168,
+              "f1_score": 0.9566,
+              "support": 1610,
+              "false_positives": 0
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 99.81,
+          "accuracy_std": 0.18,
+          "balanced_accuracy": 99.6,
+          "balanced_accuracy_std": 0.39,
+          "macro_f1": 0.9973,
+          "macro_f1_std": 0.0026,
+          "top1_localization_accuracy": 67.5,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 100.0,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9975,
+              "recall": 1.0,
+              "f1_score": 0.9988,
+              "support": 5230,
+              "false_positives": 13
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9919,
+              "f1_score": 0.9959,
+              "support": 1610,
+              "false_positives": 0
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 99.93,
+          "accuracy_std": 0.1,
+          "balanced_accuracy": 99.84,
+          "balanced_accuracy_std": 0.21,
+          "macro_f1": 0.999,
+          "macro_f1_std": 0.0014,
+          "top1_localization_accuracy": 35.18,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 67.69,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.05,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.999,
+              "recall": 1.0,
+              "f1_score": 0.9995,
+              "support": 5230,
+              "false_positives": 5
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 1
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9969,
+              "f1_score": 0.9984,
+              "support": 1610,
+              "false_positives": 0
+            }
+          }
+        }
+      }
+    },
+    "555": {
+      "nodes": [
+        "NodeA_Tx",
+        "NodeA_Booster",
+        "NodeB_Preamp",
+        "NodeB_WSS",
+        "NodeB_Booster",
+        "NodeC_Preamp",
+        "NodeC_WSS",
+        "NodeC_Booster",
+        "NodeD_Preamp",
+        "NodeD_WSS",
+        "NodeD_Rx"
+      ],
+      "total_windows": 2692,
+      "nominal_windows": 215,
+      "span_attenuation_windows": 2477,
+      "wss_detuning_windows": 0,
+      "domain_scoped": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 26.97,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 59.52,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.4804,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 25.91,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 72.22,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.208,
+              "f1_score": 0.3444,
+              "support": 1976,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 1362
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.4492,
+              "recall": 0.9825,
+              "f1_score": 0.6165,
+              "support": 171,
+              "false_positives": 206
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 94.88,
+          "accuracy_std": 10.45,
+          "balanced_accuracy": 97.79,
+          "balanced_accuracy_std": 3.01,
+          "macro_f1": 0.9517,
+          "macro_f1_std": 0.054,
+          "top1_localization_accuracy": 46.31,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 72.42,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9975,
+              "recall": 0.9838,
+              "f1_score": 0.9906,
+              "support": 19760,
+              "false_positives": 48
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 732
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.8385,
+              "recall": 0.9719,
+              "f1_score": 0.9003,
+              "support": 1710,
+              "false_positives": 320
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 68.81,
+          "accuracy_std": 11.29,
+          "balanced_accuracy": 97.63,
+          "balanced_accuracy_std": 2.11,
+          "macro_f1": 0.9866,
+          "macro_f1_std": 0.0122,
+          "top1_localization_accuracy": 40.77,
+          "top1_localization_accuracy_std": 9.43,
+          "stage_localization_accuracy": 87.27,
+          "stage_localization_accuracy_std": 9.63,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9959,
+              "recall": 0.9999,
+              "f1_score": 0.9979,
+              "support": 19760,
+              "false_positives": 81
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 6616
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9526,
+              "f1_score": 0.9757,
+              "support": 1710,
+              "false_positives": 0
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 86.66,
+          "accuracy_std": 12.9,
+          "balanced_accuracy": 97.69,
+          "balanced_accuracy_std": 1.73,
+          "macro_f1": 0.987,
+          "macro_f1_std": 0.0098,
+          "top1_localization_accuracy": 22.56,
+          "top1_localization_accuracy_std": 3.98,
+          "stage_localization_accuracy": 72.42,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.996,
+              "recall": 1.0,
+              "f1_score": 0.998,
+              "support": 19760,
+              "false_positives": 79
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 2785
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9538,
+              "f1_score": 0.9764,
+              "support": 1710,
+              "false_positives": 0
+            }
+          }
+        }
+      },
+      "open_world": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 26.97,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 59.52,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.5215,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 21.15,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 72.42,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.208,
+              "f1_score": 0.3444,
+              "support": 1976,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 1362
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 64
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.5419,
+              "recall": 0.9825,
+              "f1_score": 0.6985,
+              "support": 171,
+              "false_positives": 142
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 89.3,
+          "accuracy_std": 9.24,
+          "balanced_accuracy": 97.6,
+          "balanced_accuracy_std": 1.33,
+          "macro_f1": 0.9215,
+          "macro_f1_std": 0.0509,
+          "top1_localization_accuracy": 46.31,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 72.42,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9989,
+              "recall": 0.9701,
+              "f1_score": 0.9843,
+              "support": 19760,
+              "false_positives": 21
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 709
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 861
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 137
+            },
+            "Nominal": {
+              "precision": 0.7446,
+              "recall": 0.9819,
+              "f1_score": 0.8469,
+              "support": 1710,
+              "false_positives": 576
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 51.49,
+          "accuracy_std": 5.81,
+          "balanced_accuracy": 99.65,
+          "balanced_accuracy_std": 0.54,
+          "macro_f1": 0.9971,
+          "macro_f1_std": 0.0043,
+          "top1_localization_accuracy": 33.26,
+          "top1_localization_accuracy_std": 8.05,
+          "stage_localization_accuracy": 79.57,
+          "stage_localization_accuracy_std": 8.05,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9996,
+              "recall": 0.9972,
+              "f1_score": 0.9984,
+              "support": 19760,
+              "false_positives": 7
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 8106
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 31
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 2272
+            },
+            "Nominal": {
+              "precision": 0.9959,
+              "recall": 0.9959,
+              "f1_score": 0.9959,
+              "support": 1710,
+              "false_positives": 7
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 71.69,
+          "accuracy_std": 12.19,
+          "balanced_accuracy": 99.85,
+          "balanced_accuracy_std": 0.27,
+          "macro_f1": 0.9992,
+          "macro_f1_std": 0.0015,
+          "top1_localization_accuracy": 18.82,
+          "top1_localization_accuracy_std": 8.82,
+          "stage_localization_accuracy": 72.39,
+          "stage_localization_accuracy_std": 0.03,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9997,
+              "recall": 1.0,
+              "f1_score": 0.9999,
+              "support": 19760,
+              "false_positives": 5
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 3782
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 119
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 2172
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9971,
+              "f1_score": 0.9985,
+              "support": 1710,
+              "false_positives": 0
+            }
+          }
+        }
+      }
+    },
+    "585": {
+      "nodes": [
+        "NodeA_Tx",
+        "NodeA_Booster",
+        "NodeB_Preamp",
+        "NodeB_WSS",
+        "NodeB_Booster",
+        "NodeC_Preamp",
+        "NodeC_WSS",
+        "NodeC_Booster",
+        "NodeD_Preamp",
+        "NodeD_WSS",
+        "NodeD_Rx"
+      ],
+      "total_windows": 3116,
+      "nominal_windows": 770,
+      "span_attenuation_windows": 1922,
+      "wss_detuning_windows": 424,
+      "domain_scoped": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 48.13,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 62.12,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.5342,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 36.15,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 63.53,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.3858,
+              "f1_score": 0.5568,
+              "support": 1532,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.1866,
+              "recall": 0.8373,
+              "f1_score": 0.3051,
+              "support": 338,
+              "false_positives": 1234
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.8775,
+              "recall": 0.6407,
+              "f1_score": 0.7406,
+              "support": 615,
+              "false_positives": 55
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 82.95,
+          "accuracy_std": 5.18,
+          "balanced_accuracy": 88.67,
+          "balanced_accuracy_std": 5.56,
+          "macro_f1": 0.8278,
+          "macro_f1_std": 0.0676,
+          "top1_localization_accuracy": 39.98,
+          "top1_localization_accuracy_std": 4.45,
+          "stage_localization_accuracy": 67.1,
+          "stage_localization_accuracy_std": 4.45,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9296,
+              "recall": 0.9418,
+              "f1_score": 0.9357,
+              "support": 15320,
+              "false_positives": 1092
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.5233,
+              "recall": 0.7686,
+              "f1_score": 0.6226,
+              "support": 3380,
+              "false_positives": 2367
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.8822,
+              "recall": 0.9496,
+              "f1_score": 0.9146,
+              "support": 6150,
+              "false_positives": 780
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 72.11,
+          "accuracy_std": 5.03,
+          "balanced_accuracy": 86.9,
+          "balanced_accuracy_std": 4.59,
+          "macro_f1": 0.7638,
+          "macro_f1_std": 0.0317,
+          "top1_localization_accuracy": 46.07,
+          "top1_localization_accuracy_std": 0.58,
+          "stage_localization_accuracy": 73.45,
+          "stage_localization_accuracy_std": 0.58,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9431,
+              "recall": 0.8871,
+              "f1_score": 0.9142,
+              "support": 15320,
+              "false_positives": 820
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.3297,
+              "recall": 0.782,
+              "f1_score": 0.4638,
+              "support": 3380,
+              "false_positives": 5374
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.8867,
+              "recall": 0.938,
+              "f1_score": 0.9117,
+              "support": 6150,
+              "false_positives": 737
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 75.84,
+          "accuracy_std": 3.77,
+          "balanced_accuracy": 93.24,
+          "balanced_accuracy_std": 2.01,
+          "macro_f1": 0.8144,
+          "macro_f1_std": 0.0198,
+          "top1_localization_accuracy": 43.04,
+          "top1_localization_accuracy_std": 3.44,
+          "stage_localization_accuracy": 70.42,
+          "stage_localization_accuracy_std": 3.44,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9318,
+              "recall": 0.904,
+              "f1_score": 0.9177,
+              "support": 15320,
+              "false_positives": 1014
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.3987,
+              "recall": 0.9373,
+              "f1_score": 0.5595,
+              "support": 3380,
+              "false_positives": 4777
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.9652,
+              "recall": 0.9559,
+              "f1_score": 0.9605,
+              "support": 6150,
+              "false_positives": 212
+            }
+          }
+        }
+      },
+      "open_world": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 47.77,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 62.12,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.5342,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 36.15,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 63.53,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.3858,
+              "f1_score": 0.5568,
+              "support": 1532,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.1866,
+              "recall": 0.8373,
+              "f1_score": 0.3051,
+              "support": 338,
+              "false_positives": 1234
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 4
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 23
+            },
+            "Nominal": {
+              "precision": 0.8775,
+              "recall": 0.6407,
+              "f1_score": 0.7406,
+              "support": 615,
+              "false_positives": 55
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 63.56,
+          "accuracy_std": 8.21,
+          "balanced_accuracy": 86.84,
+          "balanced_accuracy_std": 5.29,
+          "macro_f1": 0.7855,
+          "macro_f1_std": 0.0222,
+          "top1_localization_accuracy": 38.39,
+          "top1_localization_accuracy_std": 3.7,
+          "stage_localization_accuracy": 65.5,
+          "stage_localization_accuracy_std": 3.7,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9382,
+              "recall": 0.9123,
+              "f1_score": 0.925,
+              "support": 15320,
+              "false_positives": 921
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.4076,
+              "recall": 0.7737,
+              "f1_score": 0.5339,
+              "support": 3380,
+              "false_positives": 3801
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 14
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 4105
+            },
+            "Nominal": {
+              "precision": 0.8803,
+              "recall": 0.9192,
+              "f1_score": 0.8993,
+              "support": 6150,
+              "false_positives": 769
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 55.49,
+          "accuracy_std": 3.79,
+          "balanced_accuracy": 87.03,
+          "balanced_accuracy_std": 4.64,
+          "macro_f1": 0.7567,
+          "macro_f1_std": 0.0354,
+          "top1_localization_accuracy": 44.88,
+          "top1_localization_accuracy_std": 2.33,
+          "stage_localization_accuracy": 72.26,
+          "stage_localization_accuracy_std": 2.33,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9565,
+              "recall": 0.8862,
+              "f1_score": 0.92,
+              "support": 15320,
+              "false_positives": 617
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.3033,
+              "recall": 0.8015,
+              "f1_score": 0.4401,
+              "support": 3380,
+              "false_positives": 6223
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 3718
+            },
+            "Nominal": {
+              "precision": 0.8943,
+              "recall": 0.9233,
+              "f1_score": 0.9086,
+              "support": 6150,
+              "false_positives": 671
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 59.07,
+          "accuracy_std": 3.41,
+          "balanced_accuracy": 92.08,
+          "balanced_accuracy_std": 1.72,
+          "macro_f1": 0.7969,
+          "macro_f1_std": 0.0195,
+          "top1_localization_accuracy": 39.34,
+          "top1_localization_accuracy_std": 3.24,
+          "stage_localization_accuracy": 66.72,
+          "stage_localization_accuracy_std": 3.24,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9343,
+              "recall": 0.8868,
+              "f1_score": 0.9099,
+              "support": 15320,
+              "false_positives": 955
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.3652,
+              "recall": 0.9379,
+              "f1_score": 0.5257,
+              "support": 3380,
+              "false_positives": 5510
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 3495
+            },
+            "Nominal": {
+              "precision": 0.9649,
+              "recall": 0.9379,
+              "f1_score": 0.9512,
+              "support": 6150,
+              "false_positives": 210
+            }
+          }
+        }
+      }
+    },
+    "888": {
+      "nodes": [
+        "NodeA_Tx",
+        "NodeA_Booster",
+        "NodeB_Preamp",
+        "NodeB_WSS",
+        "NodeB_Booster",
+        "NodeC_Preamp",
+        "NodeC_WSS",
+        "NodeC_Booster",
+        "NodeD_Preamp",
+        "NodeD_WSS",
+        "NodeD_Rx"
+      ],
+      "total_windows": 4422,
+      "nominal_windows": 962,
+      "span_attenuation_windows": 2928,
+      "wss_detuning_windows": 532,
+      "domain_scoped": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 34.84,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 39.91,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.2434,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 57.32,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 95.87,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.1973,
+              "f1_score": 0.3296,
+              "support": 2336,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 424,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.2504,
+              "recall": 1.0,
+              "f1_score": 0.4005,
+              "support": 768,
+              "false_positives": 2299
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 94.6,
+          "accuracy_std": 4.35,
+          "balanced_accuracy": 95.47,
+          "balanced_accuracy_std": 6.96,
+          "macro_f1": 0.9407,
+          "macro_f1_std": 0.0637,
+          "top1_localization_accuracy": 68.75,
+          "top1_localization_accuracy_std": 1.71,
+          "stage_localization_accuracy": 91.71,
+          "stage_localization_accuracy_std": 1.69,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9726,
+              "recall": 0.9451,
+              "f1_score": 0.9586,
+              "support": 23360,
+              "false_positives": 623
+            },
+            "WSS Passband Narrowing": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1_score": 1.0,
+              "support": 4240,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.8462,
+              "recall": 0.9189,
+              "f1_score": 0.881,
+              "support": 7680,
+              "false_positives": 1283
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 94.74,
+          "accuracy_std": 1.73,
+          "balanced_accuracy": 97.35,
+          "balanced_accuracy_std": 0.87,
+          "macro_f1": 0.9506,
+          "macro_f1_std": 0.0162,
+          "top1_localization_accuracy": 55.11,
+          "top1_localization_accuracy_std": 3.06,
+          "stage_localization_accuracy": 91.78,
+          "stage_localization_accuracy_std": 3.85,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.9205,
+              "f1_score": 0.9586,
+              "support": 23360,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1_score": 1.0,
+              "support": 4240,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.8054,
+              "recall": 1.0,
+              "f1_score": 0.8922,
+              "support": 7680,
+              "false_positives": 1856
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 97.2,
+          "accuracy_std": 2.3,
+          "balanced_accuracy": 98.59,
+          "balanced_accuracy_std": 1.16,
+          "macro_f1": 0.9733,
+          "macro_f1_std": 0.0216,
+          "top1_localization_accuracy": 54.19,
+          "top1_localization_accuracy_std": 3.56,
+          "stage_localization_accuracy": 92.0,
+          "stage_localization_accuracy_std": 3.64,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.9577,
+              "f1_score": 0.9784,
+              "support": 23360,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1_score": 1.0,
+              "support": 4240,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.8861,
+              "recall": 1.0,
+              "f1_score": 0.9396,
+              "support": 7680,
+              "false_positives": 987
+            }
+          }
+        }
+      },
+      "open_world": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 21.77,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 39.91,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.2754,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 15.36,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 38.04,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.1973,
+              "f1_score": 0.3296,
+              "support": 2336,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 424,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 1203
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.3303,
+              "recall": 1.0,
+              "f1_score": 0.4966,
+              "support": 768,
+              "false_positives": 1557
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 78.3,
+          "accuracy_std": 6.76,
+          "balanced_accuracy": 97.03,
+          "balanced_accuracy_std": 2.73,
+          "macro_f1": 0.9578,
+          "macro_f1_std": 0.0234,
+          "top1_localization_accuracy": 61.58,
+          "top1_localization_accuracy_std": 0.05,
+          "stage_localization_accuracy": 84.61,
+          "stage_localization_accuracy_std": 0.05,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9876,
+              "recall": 0.9469,
+              "f1_score": 0.9668,
+              "support": 23360,
+              "false_positives": 278
+            },
+            "WSS Passband Narrowing": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1_score": 1.0,
+              "support": 4240,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 6136
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.8564,
+              "recall": 0.9638,
+              "f1_score": 0.9069,
+              "support": 7680,
+              "false_positives": 1241
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 87.16,
+          "accuracy_std": 1.81,
+          "balanced_accuracy": 97.28,
+          "balanced_accuracy_std": 0.89,
+          "macro_f1": 0.9494,
+          "macro_f1_std": 0.0165,
+          "top1_localization_accuracy": 55.39,
+          "top1_localization_accuracy_std": 3.37,
+          "stage_localization_accuracy": 93.83,
+          "stage_localization_accuracy_std": 3.44,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.9185,
+              "f1_score": 0.9575,
+              "support": 23360,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1_score": 1.0,
+              "support": 4240,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 2149
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 477
+            },
+            "Nominal": {
+              "precision": 0.8013,
+              "recall": 1.0,
+              "f1_score": 0.8897,
+              "support": 7680,
+              "false_positives": 1904
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 84.18,
+          "accuracy_std": 3.06,
+          "balanced_accuracy": 98.06,
+          "balanced_accuracy_std": 1.01,
+          "macro_f1": 0.9634,
+          "macro_f1_std": 0.0185,
+          "top1_localization_accuracy": 58.25,
+          "top1_localization_accuracy_std": 5.88,
+          "stage_localization_accuracy": 94.55,
+          "stage_localization_accuracy_std": 3.41,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.9418,
+              "f1_score": 0.97,
+              "support": 23360,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1_score": 1.0,
+              "support": 4240,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 4221
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 1
+            },
+            "Nominal": {
+              "precision": 0.8497,
+              "recall": 1.0,
+              "f1_score": 0.9187,
+              "support": 7680,
+              "false_positives": 1359
+            }
+          }
+        }
+      }
+    },
+    "8888": {
+      "nodes": [
+        "NodeA_Tx",
+        "NodeA_Booster",
+        "NodeB_Preamp",
+        "NodeB_WSS",
+        "NodeB_Booster",
+        "NodeC_Preamp",
+        "NodeC_WSS",
+        "NodeC_Booster",
+        "NodeD_Preamp",
+        "NodeD_WSS",
+        "NodeD_Booster",
+        "NodeE_Preamp",
+        "NodeE_WSS",
+        "NodeE_Rx"
+      ],
+      "total_windows": 1520,
+      "nominal_windows": 198,
+      "span_attenuation_windows": 1322,
+      "wss_detuning_windows": 0,
+      "domain_scoped": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 25.14,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 51.32,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.6018,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 52.04,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 84.08,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.1592,
+              "f1_score": 0.2747,
+              "support": 1055,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 908
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.8671,
+              "f1_score": 0.9288,
+              "support": 158,
+              "false_positives": 0
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 99.62,
+          "accuracy_std": 0.13,
+          "balanced_accuracy": 98.54,
+          "balanced_accuracy_std": 0.49,
+          "macro_f1": 0.9915,
+          "macro_f1_std": 0.0029,
+          "top1_localization_accuracy": 16.02,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 84.08,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9957,
+              "recall": 1.0,
+              "f1_score": 0.9978,
+              "support": 10550,
+              "false_positives": 46
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9709,
+              "f1_score": 0.9852,
+              "support": 1580,
+              "false_positives": 0
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 98.25,
+          "accuracy_std": 0.39,
+          "balanced_accuracy": 93.29,
+          "balanced_accuracy_std": 1.48,
+          "macro_f1": 0.9589,
+          "macro_f1_std": 0.0097,
+          "top1_localization_accuracy": 16.82,
+          "top1_localization_accuracy_std": 2.73,
+          "stage_localization_accuracy": 84.08,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9803,
+              "recall": 1.0,
+              "f1_score": 0.9901,
+              "support": 10550,
+              "false_positives": 212
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.8658,
+              "f1_score": 0.9281,
+              "support": 1580,
+              "false_positives": 0
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 98.07,
+          "accuracy_std": 0.67,
+          "balanced_accuracy": 92.59,
+          "balanced_accuracy_std": 2.56,
+          "macro_f1": 0.9541,
+          "macro_f1_std": 0.0172,
+          "top1_localization_accuracy": 16.02,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 84.08,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9783,
+              "recall": 1.0,
+              "f1_score": 0.989,
+              "support": 10550,
+              "false_positives": 234
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.8519,
+              "f1_score": 0.92,
+              "support": 1580,
+              "false_positives": 0
+            }
+          }
+        }
+      },
+      "open_world": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 25.14,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 51.32,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.6018,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 51.94,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 84.08,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.1592,
+              "f1_score": 0.2747,
+              "support": 1055,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 908
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.8671,
+              "f1_score": 0.9288,
+              "support": 158,
+              "false_positives": 0
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 99.92,
+          "accuracy_std": 0.17,
+          "balanced_accuracy": 99.75,
+          "balanced_accuracy_std": 0.66,
+          "macro_f1": 0.9986,
+          "macro_f1_std": 0.0036,
+          "top1_localization_accuracy": 16.02,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 84.08,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9996,
+              "recall": 1.0,
+              "f1_score": 0.9998,
+              "support": 10550,
+              "false_positives": 4
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 7
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9949,
+              "f1_score": 0.9975,
+              "support": 1580,
+              "false_positives": 0
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 99.47,
+          "accuracy_std": 0.44,
+          "balanced_accuracy": 97.97,
+          "balanced_accuracy_std": 1.68,
+          "macro_f1": 0.988,
+          "macro_f1_std": 0.0101,
+          "top1_localization_accuracy": 14.69,
+          "top1_localization_accuracy_std": 3.01,
+          "stage_localization_accuracy": 84.08,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9941,
+              "recall": 1.0,
+              "f1_score": 0.997,
+              "support": 10550,
+              "false_positives": 63
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 24
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9595,
+              "f1_score": 0.9793,
+              "support": 1580,
+              "false_positives": 0
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 99.48,
+          "accuracy_std": 0.4,
+          "balanced_accuracy": 98.01,
+          "balanced_accuracy_std": 1.55,
+          "macro_f1": 0.9882,
+          "macro_f1_std": 0.0094,
+          "top1_localization_accuracy": 16.02,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 84.08,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9941,
+              "recall": 1.0,
+              "f1_score": 0.997,
+              "support": 10550,
+              "false_positives": 63
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 4
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9601,
+              "f1_score": 0.9797,
+              "support": 1580,
+              "false_positives": 0
+            }
+          }
+        }
+      }
+    },
+    "888_10G": {
+      "nodes": [
+        "NodeA_Tx",
+        "NodeA_Booster",
+        "NodeB_Preamp",
+        "NodeB_WSS",
+        "NodeB_Booster",
+        "NodeC_Preamp",
+        "NodeC_WSS",
+        "NodeC_Booster",
+        "NodeD_Preamp",
+        "NodeD_WSS",
+        "NodeD_Rx"
+      ],
+      "total_windows": 3220,
+      "nominal_windows": 226,
+      "span_attenuation_windows": 2994,
+      "wss_detuning_windows": 0,
+      "domain_scoped": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 7.01,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 50.0,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.0667,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 46.73,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 73.37,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 2388,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 49
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.0715,
+              "recall": 1.0,
+              "f1_score": 0.1334,
+              "support": 180,
+              "false_positives": 2339
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 94.73,
+          "accuracy_std": 0.3,
+          "balanced_accuracy": 62.42,
+          "balanced_accuracy_std": 2.12,
+          "macro_f1": 0.6843,
+          "macro_f1_std": 0.0276,
+          "top1_localization_accuracy": 26.63,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 73.37,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9464,
+              "recall": 1.0,
+              "f1_score": 0.9725,
+              "support": 23880,
+              "false_positives": 1353
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.2483,
+              "f1_score": 0.3979,
+              "support": 1800,
+              "false_positives": 0
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 95.07,
+          "accuracy_std": 0.31,
+          "balanced_accuracy": 64.83,
+          "balanced_accuracy_std": 2.24,
+          "macro_f1": 0.7149,
+          "macro_f1_std": 0.0281,
+          "top1_localization_accuracy": 45.73,
+          "top1_localization_accuracy_std": 1.32,
+          "stage_localization_accuracy": 73.37,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9497,
+              "recall": 1.0,
+              "f1_score": 0.9742,
+              "support": 23880,
+              "false_positives": 1266
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.2967,
+              "f1_score": 0.4576,
+              "support": 1800,
+              "false_positives": 0
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 95.09,
+          "accuracy_std": 0.36,
+          "balanced_accuracy": 65.0,
+          "balanced_accuracy_std": 2.53,
+          "macro_f1": 0.7168,
+          "macro_f1_std": 0.0304,
+          "top1_localization_accuracy": 45.09,
+          "top1_localization_accuracy_std": 1.62,
+          "stage_localization_accuracy": 73.37,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9499,
+              "recall": 1.0,
+              "f1_score": 0.9743,
+              "support": 23880,
+              "false_positives": 1260
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.3,
+              "f1_score": 0.4615,
+              "support": 1800,
+              "false_positives": 0
+            }
+          }
+        }
+      },
+      "open_world": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 5.96,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 42.5,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.0573,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 46.73,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 73.37,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 2388,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 49
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 27
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.0614,
+              "recall": 0.85,
+              "f1_score": 0.1145,
+              "support": 180,
+              "false_positives": 2339
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 78.43,
+          "accuracy_std": 0.94,
+          "balanced_accuracy": 65.53,
+          "balanced_accuracy_std": 4.02,
+          "macro_f1": 0.722,
+          "macro_f1_std": 0.047,
+          "top1_localization_accuracy": 26.63,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 73.37,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9525,
+              "recall": 1.0,
+              "f1_score": 0.9757,
+              "support": 23880,
+              "false_positives": 1191
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 924
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 4299
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.3106,
+              "f1_score": 0.4739,
+              "support": 1800,
+              "false_positives": 0
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 78.89,
+          "accuracy_std": 1.38,
+          "balanced_accuracy": 74.0,
+          "balanced_accuracy_std": 2.34,
+          "macro_f1": 0.8141,
+          "macro_f1_std": 0.0232,
+          "top1_localization_accuracy": 45.49,
+          "top1_localization_accuracy_std": 1.4,
+          "stage_localization_accuracy": 73.37,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9625,
+              "recall": 1.0,
+              "f1_score": 0.9809,
+              "support": 23880,
+              "false_positives": 930
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 165
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 4484
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.48,
+              "f1_score": 0.6486,
+              "support": 1800,
+              "false_positives": 0
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 78.38,
+          "accuracy_std": 1.9,
+          "balanced_accuracy": 72.25,
+          "balanced_accuracy_std": 2.58,
+          "macro_f1": 0.7969,
+          "macro_f1_std": 0.0249,
+          "top1_localization_accuracy": 46.08,
+          "top1_localization_accuracy_std": 0.86,
+          "stage_localization_accuracy": 73.37,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9601,
+              "recall": 1.0,
+              "f1_score": 0.9796,
+              "support": 23880,
+              "false_positives": 993
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 228
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 4554
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.445,
+              "f1_score": 0.6159,
+              "support": 1800,
+              "false_positives": 0
+            }
+          }
+        }
+      }
+    },
+    "888_F": {
+      "nodes": [
+        "NodeA_Tx",
+        "NodeA_Booster",
+        "NodeB_Preamp",
+        "NodeB_WSS",
+        "NodeB_Booster",
+        "NodeC_Preamp",
+        "NodeC_WSS",
+        "NodeC_Booster",
+        "NodeD_Preamp",
+        "NodeD_WSS",
+        "NodeD_Rx"
+      ],
+      "total_windows": 2586,
+      "nominal_windows": 178,
+      "span_attenuation_windows": 2408,
+      "wss_detuning_windows": 0,
+      "domain_scoped": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 41.4,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 65.27,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.5705,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 26.81,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 53.57,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.3758,
+              "f1_score": 0.5463,
+              "support": 1921,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 1039
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.4371,
+              "recall": 0.9296,
+              "f1_score": 0.5946,
+              "support": 142,
+              "false_positives": 170
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 95.08,
+          "accuracy_std": 3.46,
+          "balanced_accuracy": 96.67,
+          "balanced_accuracy_std": 1.44,
+          "macro_f1": 0.8682,
+          "macro_f1_std": 0.0847,
+          "top1_localization_accuracy": 26.76,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 53.57,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9988,
+              "recall": 0.9483,
+              "f1_score": 0.9729,
+              "support": 19210,
+              "false_positives": 21
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.5846,
+              "recall": 0.9852,
+              "f1_score": 0.7338,
+              "support": 1420,
+              "false_positives": 994
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 99.84,
+          "accuracy_std": 0.19,
+          "balanced_accuracy": 98.8,
+          "balanced_accuracy_std": 1.36,
+          "macro_f1": 0.9934,
+          "macro_f1_std": 0.0075,
+          "top1_localization_accuracy": 64.34,
+          "top1_localization_accuracy_std": 5.0,
+          "stage_localization_accuracy": 91.1,
+          "stage_localization_accuracy_std": 5.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9982,
+              "recall": 1.0,
+              "f1_score": 0.9991,
+              "support": 19210,
+              "false_positives": 34
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9761,
+              "f1_score": 0.9879,
+              "support": 1420,
+              "false_positives": 0
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 99.57,
+          "accuracy_std": 0.22,
+          "balanced_accuracy": 96.9,
+          "balanced_accuracy_std": 1.61,
+          "macro_f1": 0.9827,
+          "macro_f1_std": 0.0091,
+          "top1_localization_accuracy": 29.78,
+          "top1_localization_accuracy_std": 3.53,
+          "stage_localization_accuracy": 56.53,
+          "stage_localization_accuracy_std": 3.53,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9954,
+              "recall": 1.0,
+              "f1_score": 0.9977,
+              "support": 19210,
+              "false_positives": 88
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.938,
+              "f1_score": 0.968,
+              "support": 1420,
+              "false_positives": 0
+            }
+          }
+        }
+      },
+      "open_world": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 41.4,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 65.27,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.5705,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 26.81,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 53.57,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.3758,
+              "f1_score": 0.5463,
+              "support": 1921,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 1039
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.4371,
+              "recall": 0.9296,
+              "f1_score": 0.5946,
+              "support": 142,
+              "false_positives": 170
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 94.22,
+          "accuracy_std": 5.01,
+          "balanced_accuracy": 95.95,
+          "balanced_accuracy_std": 2.32,
+          "macro_f1": 0.8572,
+          "macro_f1_std": 0.102,
+          "top1_localization_accuracy": 26.76,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 53.57,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9997,
+              "recall": 0.9395,
+              "f1_score": 0.9687,
+              "support": 19210,
+              "false_positives": 5
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 30
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.5448,
+              "recall": 0.9796,
+              "f1_score": 0.7002,
+              "support": 1420,
+              "false_positives": 1162
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 99.52,
+          "accuracy_std": 0.87,
+          "balanced_accuracy": 99.79,
+          "balanced_accuracy_std": 0.63,
+          "macro_f1": 0.9986,
+          "macro_f1_std": 0.0035,
+          "top1_localization_accuracy": 57.36,
+          "top1_localization_accuracy_std": 14.09,
+          "stage_localization_accuracy": 84.11,
+          "stage_localization_accuracy_std": 14.09,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9997,
+              "recall": 0.9999,
+              "f1_score": 0.9998,
+              "support": 19210,
+              "false_positives": 6
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 79
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 12
+            },
+            "Nominal": {
+              "precision": 0.9993,
+              "recall": 0.9958,
+              "f1_score": 0.9975,
+              "support": 1420,
+              "false_positives": 1
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 99.67,
+          "accuracy_std": 0.44,
+          "balanced_accuracy": 98.56,
+          "balanced_accuracy_std": 1.17,
+          "macro_f1": 0.9922,
+          "macro_f1_std": 0.0065,
+          "top1_localization_accuracy": 28.06,
+          "top1_localization_accuracy_std": 3.5,
+          "stage_localization_accuracy": 55.25,
+          "stage_localization_accuracy_std": 3.02,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 0.9985,
+              "recall": 1.0,
+              "f1_score": 0.9992,
+              "support": 19210,
+              "false_positives": 29
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 21
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 27
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 0.9711,
+              "f1_score": 0.9854,
+              "support": 1420,
+              "false_positives": 0
+            }
+          }
+        }
+      }
+    },
+    "888_old": {
+      "nodes": [
+        "NodeA_Tx",
+        "NodeA_Booster",
+        "NodeB_Preamp",
+        "NodeB_WSS",
+        "NodeB_Booster",
+        "NodeC_Preamp",
+        "NodeC_WSS",
+        "NodeC_Booster",
+        "NodeD_Preamp",
+        "NodeD_WSS",
+        "NodeD_Rx"
+      ],
+      "total_windows": 4932,
+      "nominal_windows": 612,
+      "span_attenuation_windows": 4320,
+      "wss_detuning_windows": 0,
+      "domain_scoped": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 70.8,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 91.67,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.7692,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 32.78,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 66.12,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.8333,
+              "f1_score": 0.9091,
+              "support": 3456,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 576
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.4592,
+              "recall": 1.0,
+              "f1_score": 0.6293,
+              "support": 489,
+              "false_positives": 576
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 82.48,
+          "accuracy_std": 5.84,
+          "balanced_accuracy": 95.84,
+          "balanced_accuracy_std": 4.16,
+          "macro_f1": 0.8846,
+          "macro_f1_std": 0.1154,
+          "top1_localization_accuracy": 50.0,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 83.33,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.9167,
+              "f1_score": 0.9565,
+              "support": 34560,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 4030
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 0.6293,
+              "recall": 1.0,
+              "f1_score": 0.7725,
+              "support": 4890,
+              "false_positives": 2880
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 86.86,
+          "accuracy_std": 4.38,
+          "balanced_accuracy": 100.0,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 1.0,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 50.0,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 100.0,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1_score": 1.0,
+              "support": 34560,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 5184
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1_score": 1.0,
+              "support": 4890,
+              "false_positives": 0
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 95.62,
+          "accuracy_std": 6.69,
+          "balanced_accuracy": 100.0,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 1.0,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 60.72,
+          "top1_localization_accuracy_std": 9.0,
+          "stage_localization_accuracy": 100.0,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1_score": 1.0,
+              "support": 34560,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 1728
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Nominal": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1_score": 1.0,
+              "support": 4890,
+              "false_positives": 0
+            }
+          }
+        }
+      },
+      "open_world": {
+        "0_shot": {
+          "k_shot": 0,
+          "num_runs": 1,
+          "accuracy": 12.4,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 91.67,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.7692,
+          "macro_f1_std": 0.0,
+          "top1_localization_accuracy": 0.69,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 82.32,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.8333,
+              "f1_score": 0.9091,
+              "support": 3456,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 576
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 2312
+            },
+            "Nominal": {
+              "precision": 0.4592,
+              "recall": 1.0,
+              "f1_score": 0.6293,
+              "support": 489,
+              "false_positives": 576
+            }
+          }
+        },
+        "1_shot": {
+          "k_shot": 1,
+          "num_runs": 10,
+          "accuracy": 60.41,
+          "accuracy_std": 9.38,
+          "balanced_accuracy": 91.67,
+          "balanced_accuracy_std": 0.0,
+          "macro_f1": 0.8196,
+          "macro_f1_std": 0.0747,
+          "top1_localization_accuracy": 50.0,
+          "top1_localization_accuracy_std": 0.0,
+          "stage_localization_accuracy": 83.33,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.8333,
+              "f1_score": 0.9091,
+              "support": 34560,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 4032
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 2805
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 4678
+            },
+            "Nominal": {
+              "precision": 0.5438,
+              "recall": 1.0,
+              "f1_score": 0.7045,
+              "support": 4890,
+              "false_positives": 4102
+            }
+          }
+        },
+        "3_shot": {
+          "k_shot": 3,
+          "num_runs": 10,
+          "accuracy": 32.76,
+          "accuracy_std": 7.06,
+          "balanced_accuracy": 97.48,
+          "balanced_accuracy_std": 3.8,
+          "macro_f1": 0.9858,
+          "macro_f1_std": 0.0205,
+          "top1_localization_accuracy": 64.6,
+          "top1_localization_accuracy_std": 6.29,
+          "stage_localization_accuracy": 100.0,
+          "stage_localization_accuracy_std": 0.0,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.9495,
+              "f1_score": 0.9741,
+              "support": 34560,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 5186
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 21333
+            },
+            "Nominal": {
+              "precision": 0.9982,
+              "recall": 1.0,
+              "f1_score": 0.9991,
+              "support": 4890,
+              "false_positives": 9
+            }
+          }
+        },
+        "5_shot": {
+          "k_shot": 5,
+          "num_runs": 10,
+          "accuracy": 31.08,
+          "accuracy_std": 13.49,
+          "balanced_accuracy": 92.64,
+          "balanced_accuracy_std": 1.23,
+          "macro_f1": 0.7902,
+          "macro_f1_std": 0.0271,
+          "top1_localization_accuracy": 61.64,
+          "top1_localization_accuracy_std": 7.62,
+          "stage_localization_accuracy": 94.97,
+          "stage_localization_accuracy_std": 7.62,
+          "mean_latency_ms": 0.04,
+          "per_class_pooled": {
+            "Span Attenuation": {
+              "precision": 1.0,
+              "recall": 0.8528,
+              "f1_score": 0.9205,
+              "support": 34560,
+              "false_positives": 0
+            },
+            "WSS Passband Narrowing": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 2370
+            },
+            "EDFA Degradation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 0
+            },
+            "Cascaded Saturation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 0,
+              "false_positives": 20306
+            },
+            "Nominal": {
+              "precision": 0.4901,
+              "recall": 1.0,
+              "f1_score": 0.6578,
+              "support": 4890,
+              "false_positives": 5088
+            }
+          }
+        }
+      }
+    }
+  }
+}

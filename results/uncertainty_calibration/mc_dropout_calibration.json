@@ -1,0 +1,122 @@
+{
+  "receiver_only": {
+    "mode": "receiver_only",
+    "n_query_samples": 10000,
+    "n_errors": 2822,
+    "mc_samples": 20,
+    "mc_dropout_p": 0.1,
+    "exact_accuracy_percent": 71.78,
+    "ece_10bin": 0.2117,
+    "ece_10bin_temp_scaled": 0.0996,
+    "brier_score": 0.0948,
+    "brier_score_temp_scaled": 0.0447,
+    "val_fitted_temperature": 0.3,
+    "error_detection_auroc": 0.5803,
+    "error_detection_auroc_ci95": [
+      0.5694,
+      0.5923
+    ],
+    "error_detection_auroc_entropy": 0.9431,
+    "error_detection_auroc_entropy_ci95": [
+      0.9387,
+      0.9473
+    ],
+    "mean_sigma_all": 0.0192,
+    "mean_sigma_correct": 0.0188,
+    "mean_sigma_misclassified": 0.0201,
+    "uncertainty_separation_ratio": 1.07,
+    "mean_entropy_correct": 0.3283,
+    "mean_entropy_misclassified": 0.5589,
+    "entropy_separation_ratio": 1.7
+  },
+  "sparse_opm_3link": {
+    "mode": "sparse_opm_3link",
+    "n_query_samples": 10000,
+    "n_errors": 2574,
+    "mc_samples": 20,
+    "mc_dropout_p": 0.1,
+    "exact_accuracy_percent": 74.26,
+    "ece_10bin": 0.1893,
+    "ece_10bin_temp_scaled": 0.085,
+    "brier_score": 0.0818,
+    "brier_score_temp_scaled": 0.0348,
+    "val_fitted_temperature": 0.3,
+    "error_detection_auroc": 0.6664,
+    "error_detection_auroc_ci95": [
+      0.6564,
+      0.6761
+    ],
+    "error_detection_auroc_entropy": 0.9539,
+    "error_detection_auroc_entropy_ci95": [
+      0.9501,
+      0.9577
+    ],
+    "mean_sigma_all": 0.0178,
+    "mean_sigma_correct": 0.0168,
+    "mean_sigma_misclassified": 0.0209,
+    "uncertainty_separation_ratio": 1.25,
+    "mean_entropy_correct": 0.2899,
+    "mean_entropy_misclassified": 0.5647,
+    "entropy_separation_ratio": 1.95
+  },
+  "sparse_opm_2link": {
+    "mode": "sparse_opm_2link",
+    "n_query_samples": 10000,
+    "n_errors": 2118,
+    "mc_samples": 20,
+    "mc_dropout_p": 0.1,
+    "exact_accuracy_percent": 78.82,
+    "ece_10bin": 0.183,
+    "ece_10bin_temp_scaled": 0.0932,
+    "brier_score": 0.0817,
+    "brier_score_temp_scaled": 0.0403,
+    "val_fitted_temperature": 0.35,
+    "error_detection_auroc": 0.7463,
+    "error_detection_auroc_ci95": [
+      0.7376,
+      0.7555
+    ],
+    "error_detection_auroc_entropy": 0.9054,
+    "error_detection_auroc_entropy_ci95": [
+      0.8994,
+      0.9111
+    ],
+    "mean_sigma_all": 0.0175,
+    "mean_sigma_correct": 0.016,
+    "mean_sigma_misclassified": 0.0231,
+    "uncertainty_separation_ratio": 1.44,
+    "mean_entropy_correct": 0.2842,
+    "mean_entropy_misclassified": 0.5502,
+    "entropy_separation_ratio": 1.94
+  },
+  "full": {
+    "mode": "full",
+    "n_query_samples": 10000,
+    "n_errors": 63,
+    "mc_samples": 20,
+    "mc_dropout_p": 0.1,
+    "exact_accuracy_percent": 99.37,
+    "ece_10bin": 0.0426,
+    "ece_10bin_temp_scaled": 0.0033,
+    "brier_score": 0.0043,
+    "brier_score_temp_scaled": 0.0003,
+    "val_fitted_temperature": 0.4,
+    "error_detection_auroc": 0.9731,
+    "error_detection_auroc_ci95": [
+      0.9632,
+      0.9807
+    ],
+    "error_detection_auroc_entropy": 0.9768,
+    "error_detection_auroc_entropy_ci95": [
+      0.97,
+      0.9832
+    ],
+    "mean_sigma_all": 0.0142,
+    "mean_sigma_correct": 0.014,
+    "mean_sigma_misclassified": 0.0422,
+    "uncertainty_separation_ratio": 3.01,
+    "mean_entropy_correct": 0.1454,
+    "mean_entropy_misclassified": 0.3971,
+    "entropy_separation_ratio": 2.73
+  }
+}
