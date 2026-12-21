@@ -1,0 +1,18 @@
+{
+  "id": "acsr-mqtt-telemetry",
+  "name": "ACSR telemetry ingest",
+  "connectionType": "mqtt",
+  "connectionStatus": "open",
+  "uri": "tcp://mosquitto:1883",
+  "failoverEnabled": true,
+  "clientCount": 1,
+  "sources": [
+    {
+      "addresses": ["optical/telemetry/#"],
+      "authorizationContext": ["nginx:ditto"],
+      "qos": 0
+    }
+  ],
+  "targets": []
+}
+
