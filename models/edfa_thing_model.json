@@ -1,0 +1,146 @@
+{
+    "thingId": "org.optical.network:edfa-001",
+    "policyId": "org.optical.network:optical-component-policy",
+    "definition": "org.optical.network:EDFA:2.0.0",
+    "attributes": {
+        "manufacturer": "Optical Systems Inc.",
+        "model": "EDFA-1550-AGC",
+        "serialNumber": "EDFA-2026-001",
+        "location": "Node-A-Rack-1-Slot-3",
+        "installationDate": "2026-01-01",
+        "amplifier_role": "inline",
+        "description": "C-band Erbium-Doped Fiber Amplifier with AGC power stabilization and cascaded ASE tracking"
+    },
+    "features": {
+        "operational-parameters": {
+            "properties": {
+                "control_mode": {
+                    "value": "constant_output_power",
+                    "description": "Operating control mode: constant_output_power (AGC) or constant_gain"
+                },
+                "target_output_power": {
+                    "value": 10.0,
+                    "unit": "dBm",
+                    "nominal": 10.0,
+                    "description": "AGC target total output power"
+                },
+                "gain": {
+                    "value": 20.0,
+                    "unit": "dB",
+                    "nominal": 20.0,
+                    "min": 10.0,
+                    "max": 30.0,
+                    "description": "Actual dynamic optical gain provided"
+                },
+                "target_gain": {
+                    "value": 20.0,
+                    "unit": "dB",
+                    "nominal": 20.0,
+                    "description": "Nominal design gain setpoint to compensate span loss"
+                },
+                "max_gain": {
+                    "value": 28.0,
+                    "unit": "dB",
+                    "nominal": 28.0,
+                    "description": "Upper physical limit of amplifier gain"
+                },
+                "saturation_power": {
+                    "value": 21.0,
+                    "unit": "dBm",
+                    "nominal": 21.0,
+                    "description": "Total saturated output power P_sat (3-dB gain compression point)"
+                },
+                "noise_figure": {
+                    "value": 5.5,
+                    "unit": "dB",
+                    "nominal": 5.5,
+                    "min": 4.5,
+                    "max": 8.0,
+                    "description": "Amplifier noise figure NF at current operating gain"
+                },
+                "input_power": {
+                    "value": -10.0,
+                    "unit": "dBm",
+                    "description": "Total input optical power across all WDM channels"
+                },
+                "output_power": {
+                    "value": 10.0,
+                    "unit": "dBm",
+                    "nominal": 10.0,
+                    "description": "Total output optical power across all channels"
+                },
+                "tilt": {
+                    "value": 0.0,
+                    "unit": "dB/THz",
+                    "nominal": 0.0,
+                    "description": "Gain spectral tilt across C-band"
+                },
+                "ase_power": {
+                    "value": -38.0,
+                    "unit": "dBm",
+                    "description": "Locally generated ASE noise power in 0.1 nm reference bandwidth"
+                },
+                "cumulative_ase_power": {
+                    "value": -38.0,
+                    "unit": "dBm",
+                    "description": "Total accumulated downstream ASE noise in 0.1 nm reference bandwidth"
+                },
+                "osnr_db": {
+                    "value": 30.0,
+                    "unit": "dB",
+                    "description": "Estimated channel OSNR at amplifier output in 0.1 nm bandwidth"
+                },
+                "temperature": {
+                    "value": 35.0,
+                    "unit": "°C",
+                    "nominal": 35.0,
+                    "description": "Internal operating temperature"
+                }
+            }
+        },
+        "status": {
+            "properties": {
+                "operational_state": {
+                    "value": "active",
+                    "description": "Current operational state: active, standby, fault, maintenance"
+                },
+                "health_status": {
+                    "value": "healthy",
+                    "description": "Health status: healthy, degraded, critical"
+                },
+                "alarm_status": {
+                    "value": "none",
+                    "description": "Active alarms: none, low-gain, high-noise, pump-failure, saturation-alarm"
+                },
+                "last_updated": {
+                    "value": "2026-01-01T00:00:00Z",
+                    "description": "Timestamp of last parameter update"
+                }
+            }
+        },
+        "failure-simulation": {
+            "properties": {
+                "failure_type": {
+                    "value": "none",
+                    "description": "Simulated failure: none, amplification-drop, pump-failure, gain-tilt, compound-fault"
+                },
+                "failure_severity": {
+                    "value": 0.0,
+                    "unit": "%",
+                    "min": 0.0,
+                    "max": 100.0,
+                    "description": "Severity of simulated failure (0-100%)"
+                },
+                "gain_reduction_db": {
+                    "value": 0.0,
+                    "unit": "dB",
+                    "description": "Specific gain drop magnitude injected (dB)"
+                },
+                "failure_start_time": {
+                    "value": null,
+                    "description": "Timestamp when failure simulation started"
+                }
+            }
+        }
+    }
+}

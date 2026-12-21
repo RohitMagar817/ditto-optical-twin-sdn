@@ -1,0 +1,176 @@
+{
+    "thingId": "org.optical.network:wss-001",
+    "policyId": "org.optical.network:optical-component-policy",
+    "definition": "org.optical.network:WSS:2.0.0",
+    "attributes": {
+        "manufacturer": "Photonics Solutions Ltd.",
+        "model": "WSS-96CH-FLEX",
+        "serialNumber": "WSS-2026-001",
+        "location": "Node-A-Rack-1-Slot-5",
+        "installationDate": "2026-01-01",
+        "description": "96-channel Flex-Grid Wavelength Selective Switch with super-Gaussian passband profiling",
+        "num_channels": 96,
+        "channel_spacing": "50GHz"
+    },
+    "features": {
+        "operational-parameters": {
+            "properties": {
+                "insertion_loss": {
+                    "value": 5.0,
+                    "unit": "dB",
+                    "nominal": 5.0,
+                    "min": 4.0,
+                    "max": 7.0,
+                    "description": "Base optical insertion loss per channel"
+                },
+                "attenuation": {
+                    "value": 0.0,
+                    "unit": "dB",
+                    "nominal": 0.0,
+                    "min": 0.0,
+                    "max": 20.0,
+                    "description": "Dynamic variable attenuation setting"
+                },
+                "crosstalk": {
+                    "value": -40.0,
+                    "unit": "dB",
+                    "nominal": -40.0,
+                    "min": -50.0,
+                    "max": -30.0,
+                    "description": "Adjacent channel optical crosstalk"
+                },
+                "polarization_dependent_loss": {
+                    "value": 0.4,
+                    "unit": "dB",
+                    "nominal": 0.4,
+                    "min": 0.0,
+                    "max": 1.2,
+                    "description": "Maximum PDL across operating channels"
+                },
+                "switching_time": {
+                    "value": 10.0,
+                    "unit": "ms",
+                    "description": "Optical switching reconfiguration time"
+                },
+                "temperature": {
+                    "value": 32.0,
+                    "unit": "°C",
+                    "nominal": 32.0,
+                    "min": 0.0,
+                    "max": 70.0,
+                    "description": "Internal operating temperature"
+                }
+            }
+        },
+        "filter-parameters": {
+            "properties": {
+                "filter_profile": {
+                    "value": "super-gaussian",
+                    "description": "Filter passband transfer function shape"
+                },
+                "super_gaussian_order": {
+                    "value": 2.5,
+                    "nominal": 2.5,
+                    "description": "Super-Gaussian filter exponent m in exp(-0.5 * (f/sigma)^(2m))"
+                },
+                "filter_bandwidth_3db_ghz": {
+                    "value": 45.0,
+                    "unit": "GHz",
+                    "nominal": 45.0,
+                    "description": "3-dB optical bandwidth of the passband channel"
+                },
+                "central_frequency_thz": {
+                    "value": 192.4,
+                    "unit": "THz",
+                    "nominal": 192.4,
+                    "description": "Nominal ITU grid optical center frequency"
+                },
+                "frequency_offset_ghz": {
+                    "value": 0.0,
+                    "unit": "GHz",
+                    "nominal": 0.0,
+                    "description": "Filter central frequency detuning / shift Delta_f"
+                },
+                "in_band_ripple_db": {
+                    "value": 0.2,
+                    "unit": "dB",
+                    "nominal": 0.2,
+                    "description": "Passband ripple within +/- 15 GHz of channel center"
+                }
+            }
+        },
+        "channel-configuration": {
+            "properties": {
+                "active_channels": {
+                    "value": 80,
+                    "description": "Number of currently active wavelength channels"
+                },
+                "routing_table": {
+                    "value": {},
+                    "description": "Mapping of input channels to output ports"
+                },
+                "per_channel_attenuation": {
+                    "value": {},
+                    "description": "Individual attenuation settings per channel (dB)"
+                },
+                "per_channel_frequency_offset": {
+                    "value": {},
+                    "description": "Individual frequency offset per channel (GHz)"
+                }
+            }
+        },
+        "status": {
+            "properties": {
+                "operational_state": {
+                    "value": "active",
+                    "description": "Current operational state: active, standby, fault, maintenance"
+                },
+                "health_status": {
+                    "value": "healthy",
+                    "description": "Health status: healthy, degraded, critical"
+                },
+                "alarm_status": {
+                    "value": "none",
+                    "description": "Active alarms: none, high-loss, filter-drift, calibration-error"
+                },
+                "last_updated": {
+                    "value": "2026-01-01T00:00:00Z",
+                    "description": "Timestamp of last parameter update"
+                }
+            }
+        },
+        "failure-simulation": {
+            "properties": {
+                "failure_type": {
+                    "value": "none",
+                    "description": "Simulated failure: none, attenuation-increase, port-blockage, filter-shift, compound-fault"
+                },
+                "failure_severity": {
+                    "value": 0.0,
+                    "unit": "%",
+                    "min": 0.0,
+                    "max": 100.0,
+                    "description": "Severity of simulated failure (0-100%)"
+                },
+                "filter_shift_ghz": {
+                    "value": 0.0,
+                    "unit": "GHz",
+                    "description": "Calibrated filter detuning magnitude (e.g. 6.25 GHz, 12.5 GHz)"
+                },
+                "excess_loss_db": {
+                    "value": 0.0,
+                    "unit": "dB",
+                    "description": "Calibrated attenuation magnitude (e.g. 3.0 dB, 5.0 dB, 7.0 dB)"
+                },
+                "affected_channels": {
+                    "value": [],
+                    "description": "List of channel numbers affected by failure"
+                },
+                "failure_start_time": {
+                    "value": null,
+                    "description": "Timestamp when failure simulation started"
+                }
+            }
+        }
+    }
+}
