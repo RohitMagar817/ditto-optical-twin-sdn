@@ -1,0 +1,159 @@
+services:
+  # MongoDB for Eclipse Ditto persistence
+  mongodb:
+    image: mongo:7.0
+    restart: unless-stopped
+    environment:
+      - MONGO_INITDB_DATABASE=ditto
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - ditto-network
+    healthcheck:
+      test: [ "CMD", "mongosh", "--eval", "db.adminCommand('ping')" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+
+  # Eclipse Mosquitto MQTT Broker (Southbound Telemetry Streaming)
+  mosquitto:
+    image: eclipse-mosquitto:2
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./ditto-config/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+    networks:
+      - ditto-network
+
+  # Eclipse Ditto - Policies Service
+  policies:
+    image: eclipse/ditto-policies:latest
+    restart: unless-stopped
+    environment:
+      - MONGO_DB_HOSTNAME=mongodb
+      - MONGO_DB_PORT=27017
+      - MONGO_DB_DATABASE=policies
+      - BIND_HOSTNAME=0.0.0.0
+      - BIND_PORT=2551
+      - JAVA_TOOL_OPTIONS=-Dpekko.cluster.seed-nodes.0=pekko://ditto-cluster@policies:2551 -Dpekko.cluster.seed-nodes.1=pekko://ditto-cluster@things:2551 -Dpekko.remote.artery.canonical.hostname=policies
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - ditto-network
+
+  # Eclipse Ditto - Things Service
+  things:
+    image: eclipse/ditto-things:latest
+    restart: unless-stopped
+    environment:
+      - MONGO_DB_HOSTNAME=mongodb
+      - MONGO_DB_PORT=27017
+      - MONGO_DB_DATABASE=things
+      - BIND_HOSTNAME=0.0.0.0
+      - BIND_PORT=2551
+      - JAVA_TOOL_OPTIONS=-Dpekko.cluster.seed-nodes.0=pekko://ditto-cluster@policies:2551 -Dpekko.cluster.seed-nodes.1=pekko://ditto-cluster@things:2551 -Dpekko.remote.artery.canonical.hostname=things
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - ditto-network
+
+  # Eclipse Ditto - Things Search Service
+  things-search:
+    image: eclipse/ditto-things-search:latest
+    restart: unless-stopped
+    environment:
+      - MONGO_DB_HOSTNAME=mongodb
+      - MONGO_DB_PORT=27017
+      - MONGO_DB_DATABASE=search
+      - BIND_HOSTNAME=0.0.0.0
+      - BIND_PORT=2551
+      - JAVA_TOOL_OPTIONS=-Dpekko.cluster.seed-nodes.0=pekko://ditto-cluster@policies:2551 -Dpekko.cluster.seed-nodes.1=pekko://ditto-cluster@things:2551 -Dpekko.remote.artery.canonical.hostname=things-search
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - ditto-network
+
+  # Eclipse Ditto - Connectivity Service
+  connectivity:
+    image: eclipse/ditto-connectivity:latest
+    restart: unless-stopped
+    environment:
+      - MONGO_DB_HOSTNAME=mongodb
+      - MONGO_DB_PORT=27017
+      - MONGO_DB_DATABASE=connectivity
+      - BIND_HOSTNAME=0.0.0.0
+      - BIND_PORT=2551
+      - JAVA_TOOL_OPTIONS=-Dpekko.cluster.seed-nodes.0=pekko://ditto-cluster@policies:2551 -Dpekko.cluster.seed-nodes.1=pekko://ditto-cluster@things:2551 -Dpekko.remote.artery.canonical.hostname=connectivity
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - ditto-network
+
+  # Eclipse Ditto - Gateway Service (API Entry Point)
+  gateway:
+    image: eclipse/ditto-gateway:latest
+    restart: unless-stopped
+    environment:
+      - ENABLE_PRE_AUTHENTICATION=true
+      - DITTO_GATEWAY_AUTHENTICATION_PRE_AUTHENTICATION_ENABLED=true
+      - DITTO_GATEWAY_CORS_ENABLED=true
+      - DITTO_GATEWAY_CORS_ALLOWED_ORIGINS="*"
+      - DITTO_GATEWAY_CORS_ALLOWED_METHODS="GET,POST,PUT,DELETE,OPTIONS"
+      - DITTO_GATEWAY_CORS_ALLOWED_HEADERS="Authorization,Content-Type,x-ditto-pre-authenticated,origin,accept"
+      - BIND_HOSTNAME=0.0.0.0
+      - BIND_PORT=2551
+      - JAVA_TOOL_OPTIONS=-Dpekko.cluster.seed-nodes.0=pekko://ditto-cluster@policies:2551 -Dpekko.cluster.seed-nodes.1=pekko://ditto-cluster@things:2551 -Dpekko.remote.artery.canonical.hostname=gateway -Dditto.gateway.authentication.pre-authentication.enabled=true
+    ports:
+      - "8080:8080"
+    depends_on:
+      - policies
+      - things
+      - things-search
+      - connectivity
+    networks:
+      - ditto-network
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:8080/status/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Eclipse Ditto - UI
+  ui:
+    image: eclipse/ditto-ui:latest
+    restart: unless-stopped
+    ports:
+      - "8082:8080"
+    environment:
+      - DITTO_API_URL=http://localhost:8080
+    networks:
+      - ditto-network
+
+  # Nginx Reverse Proxy 
+  nginx:
+    image: nginx:alpine
+    restart: unless-stopped
+    ports:
+      - "8081:80"
+    volumes:
+      - ./ditto-config/nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - gateway
+    networks:
+      - ditto-network
+
+networks:
+  ditto-network:
+    driver: bridge
+
+volumes:
+  mongodb_data:
+    driver: local
