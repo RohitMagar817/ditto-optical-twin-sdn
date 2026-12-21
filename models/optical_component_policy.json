@@ -1,0 +1,105 @@
+{
+    "policyId": "org.optical.network:optical-component-policy",
+    "entries": {
+        "owner": {
+            "subjects": {
+                "nginx:ditto": {
+                    "type": "nginx basic auth user"
+                }
+            },
+            "resources": {
+                "thing:/": {
+                    "grant": [
+                        "READ",
+                        "WRITE"
+                    ],
+                    "revoke": []
+                },
+                "policy:/": {
+                    "grant": [
+                        "READ",
+                        "WRITE"
+                    ],
+                    "revoke": []
+                },
+                "message:/": {
+                    "grant": [
+                        "READ",
+                        "WRITE"
+                    ],
+                    "revoke": []
+                }
+            }
+        },
+        "monitor": {
+            "subjects": {
+                "nginx:monitor": {
+                    "type": "nginx basic auth user"
+                }
+            },
+            "resources": {
+                "thing:/": {
+                    "grant": [
+                        "READ"
+                    ],
+                    "revoke": [
+                        "WRITE"
+                    ]
+                },
+                "policy:/": {
+                    "grant": [],
+                    "revoke": [
+                        "READ",
+                        "WRITE"
+                    ]
+                },
+                "message:/": {
+                    "grant": [
+                        "READ"
+                    ],
+                    "revoke": [
+                        "WRITE"
+                    ]
+                }
+            }
+        },
+        "controller": {
+            "subjects": {
+                "nginx:controller": {
+                    "type": "nginx basic auth user"
+                }
+            },
+            "resources": {
+                "thing:/features/operational-parameters": {
+                    "grant": [
+                        "READ",
+                        "WRITE"
+                    ],
+                    "revoke": []
+                },
+                "thing:/features/failure-simulation": {
+                    "grant": [
+                        "READ",
+                        "WRITE"
+                    ],
+                    "revoke": []
+                },
+                "thing:/features/status": {
+                    "grant": [
+                        "READ"
+                    ],
+                    "revoke": [
+                        "WRITE"
+                    ]
+                },
+                "message:/": {
+                    "grant": [
+                        "READ",
+                        "WRITE"
+                    ],
+                    "revoke": []
+                }
+            }
+        }
+    }
+}

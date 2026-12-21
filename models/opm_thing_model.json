@@ -1,0 +1,127 @@
+{
+    "thingId": "org.optical.network:opm-001",
+    "policyId": "org.optical.network:optical-component-policy",
+    "definition": "org.optical.network:OPM:2.0.0",
+    "attributes": {
+        "manufacturer": "Optical Monitoring Systems",
+        "model": "OSA-SPECTRUM-REMOTE",
+        "serialNumber": "OSA-2026-001",
+        "location": "Node-D-Rack-1-Slot-7",
+        "installationDate": "2026-01-01",
+        "description": "High-precision Optical Spectrum Analyzer (OSA) remote monitoring terminal",
+        "num_channels": 96,
+        "wavelength_range": "1528-1565nm"
+    },
+    "features": {
+        "monitoring-parameters": {
+            "properties": {
+                "peak_frequency_thz": {
+                    "value": 192.4,
+                    "unit": "THz",
+                    "nominal": 192.4,
+                    "description": "Detected peak channel optical center frequency"
+                },
+                "signal_power_dbm": {
+                    "value": -17.5,
+                    "unit": "dBm",
+                    "nominal": -17.5,
+                    "description": "Optical peak signal level in dBm"
+                },
+                "noise_power_dbm": {
+                    "value": -42.0,
+                    "unit": "dBm",
+                    "nominal": -42.0,
+                    "description": "Interpolated ASE noise floor power in 0.1 nm reference bandwidth"
+                },
+                "osnr_db": {
+                    "value": 24.5,
+                    "unit": "dB",
+                    "nominal": 24.5,
+                    "description": "Optical Signal-to-Noise Ratio (Signal_Power - Noise_Power) in 0.1 nm ref BW"
+                },
+                "osnr_jitter_std": {
+                    "value": 0.08,
+                    "unit": "dB",
+                    "nominal": 0.08,
+                    "description": "Empirical temporal measurement noise standard deviation (calibrated from testbed)"
+                },
+                "total_power": {
+                    "value": 5.0,
+                    "unit": "dBm",
+                    "description": "Total integrated optical power across scanned C-band"
+                },
+                "num_active_channels": {
+                    "value": 80,
+                    "description": "Number of detected active WDM channels"
+                },
+                "scan_resolution_nm": {
+                    "value": 0.1,
+                    "unit": "nm",
+                    "nominal": 0.1,
+                    "description": "Optical resolution bandwidth of spectrum analysis"
+                }
+            }
+        },
+        "spectrum-data": {
+            "properties": {
+                "wavelengths": {
+                    "value": [],
+                    "unit": "nm",
+                    "description": "Wavelength values of the sampled spectrum"
+                },
+                "power_levels": {
+                    "value": [],
+                    "unit": "dBm",
+                    "description": "Power levels across the spectrum scan"
+                },
+                "last_scan_time": {
+                    "value": "2026-01-01T00:00:00Z",
+                    "description": "Timestamp of last spectrum scan"
+                }
+            }
+        },
+        "status": {
+            "properties": {
+                "operational_state": {
+                    "value": "active",
+                    "description": "Current operational state: active, standby, fault, maintenance"
+                },
+                "health_status": {
+                    "value": "healthy",
+                    "description": "Health status: healthy, degraded, critical"
+                },
+                "alarm_status": {
+                    "value": "none",
+                    "description": "Active alarms: none, low-power, low-osnr, calibration-error"
+                },
+                "calibration_status": {
+                    "value": "calibrated",
+                    "description": "Calibration status: calibrated, needs-calibration"
+                },
+                "last_updated": {
+                    "value": "2026-01-01T00:00:00Z",
+                    "description": "Timestamp of last parameter update"
+                }
+            }
+        },
+        "failure-simulation": {
+            "properties": {
+                "failure_type": {
+                    "value": "none",
+                    "description": "Simulated failure: none, channel-loss, calibration-drift, compound-fault"
+                },
+                "failure_severity": {
+                    "value": 0.0,
+                    "unit": "%",
+                    "min": 0.0,
+                    "max": 100.0,
+                    "description": "Severity of simulated monitoring failure (0-100%)"
+                },
+                "failure_start_time": {
+                    "value": null,
+                    "description": "Timestamp when failure simulation started"
+                }
+            }
+        }
+    }
+}
